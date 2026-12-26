@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="36" viewBox="0 0 520 36">
+<rect width="520" height="36" rx="6" fill="#161b22"/>
+<path stroke="#373d46" d="M81 9v18m102-18v18m97-18v18m109-18v18"/>
+<g fill="#e1e4e9" font-family="Segoe UI,Arial,sans-serif" font-weight="500" font-size="14">
+<text x="44" y="23">C#</text><text x="124" y="23">.NET</text><text x="225" y="23">WPF</text><text x="322" y="23">Python</text><text x="427" y="23">PowerShell</text></g>
+<g fill="#bec5ce">
+<path d="M26 7l10 5.5v11L26 29l-10-5.5v-11z"/><path d="M30 15a5 5 0 1 0 0 6" fill="none" stroke="#151a21" stroke-width="2.3"/>
+<path d="M94 23q7-26 14-7t10-4q-5 25-13 7T94 23"/><path fill="#939da9" d="M94 23q6 3 12-6t12-5q-5-7-13 3T94 23"/>
+<path d="M196 10l17-2v18l-17-2z"/><path stroke="#161b22" stroke-width="1.5" d="M203 9v17m-8-9h19"/>
+<g transform="translate(293 8)"><path id="p" fill-rule="evenodd" d="M5 5V3Q5 0 10 0t5 3v4q0 2.5-2.8 2.5h-5Q4 9.5 4 13v2H3q-3 0-3-4.5T3 6h7V5zM7 2a1 1 0 1 0 .1 0"/><use href="#p" transform="rotate(180 10 10)" fill="#909aa6"/></g>
+<path d="M403 10h19l-4 16h-19z"/><path d="M406 14l5 4-7 4m7 0h4" stroke="#161b22" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+</g></svg>
+
